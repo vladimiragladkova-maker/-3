@@ -1,0 +1,62 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+
+    setlocale(0, "");
+
+    int number;
+
+    cout << "Введите число от 1 до 100: ";
+    cin >> number;
+
+    if (number > 0 and number <= 10)
+    {
+        cout << "Цифра в диапозоне: 1 - 10";
+    }
+    if (number > 10 and number <= 20)
+    {
+        cout << "Цифра в диапозоне: 11 - 20";
+    }
+    if (number > 20 and number <= 30)
+    {
+        cout << "Цифра в диапозоне: 21 - 30";
+    }
+    if (number > 30 and number <= 40)
+    {
+        cout << "Цифра в диапозоне: 31 - 40";
+    }
+    if (number > 40 and number <= 50)
+    {
+        cout << "Цифра в диапозоне: 41 - 50";
+    }
+    if (number > 50 and number <= 60)
+    {
+        cout << "Цифра в диапозоне: 51 - 60";
+    }
+    if (number > 60 and number <= 70)
+    {
+        cout << "Цифра в диапозоне: 61 - 70";
+    }
+    if (number > 70 and number <= 80)
+    {
+        cout << "Цифра в диапозоне: 71 - 80";
+    }
+    if (number > 80 and number <= 90)
+    {
+        cout << "Цифра в диапозоне: 81 - 90";
+    }
+    if (number > 90 and number <= 100)
+    {
+        cout << "Цифра в диапозоне: 91 - 100";
+    }
+    if (number > 100)
+    {
+        cout << "Ошибка! Число больше 100.";
+    }
+    if (number < 0)
+    {
+        cout << "Ошибка! Число меньше 0.";
+    }
+    return 0;
+}
